@@ -52,7 +52,11 @@ def api_request(url, data=None):
 
 def main():
     if not SKIP_JITTER:
-        delay_sec = random.randint(300, 3600)  # 5 to 60 minutes random jitter
+        # 15% chance to skip a slot so daily post count varies naturally (2 or 3/day)
+        if random.random() < 0.15:
+            print("Randomly skipping this slot for natural human-like cadence.")
+            return
+        delay_sec = random.randint(300, 5400)  # 5 to 90 minutes random jitter
         print(f"Sleeping {delay_sec}s ({delay_sec // 60}m) for anti-bot randomization...")
         time.sleep(delay_sec)
 

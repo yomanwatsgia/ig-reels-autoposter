@@ -2,12 +2,12 @@ name: Auto Post Instagram Reel
 
 on:
   schedule:
-    # 00:00 UTC = 05:30 AM IST (+ 5-60m random jitter = 5:35 - 6:30 AM IST)
-    - cron: "0 0 * * *"
-    # 08:00 UTC = 01:30 PM IST (+ 5-60m random jitter = 1:35 - 2:30 PM IST)
-    - cron: "0 8 * * *"
-    # 13:00 UTC = 06:30 PM IST (+ 5-60m random jitter = 6:35 - 7:30 PM IST)
-    - cron: "0 13 * * *"
+    # 01:30 UTC = 07:00 AM IST (+ 5-90m random jitter = 7:05 - 8:30 AM IST)
+    - cron: "30 1 * * *"
+    # 07:00 UTC = 12:30 PM IST (+ 5-90m random jitter = 12:35 - 2:00 PM IST)
+    - cron: "0 7 * * *"
+    # 13:30 UTC = 07:00 PM IST (+ 5-90m random jitter = 7:05 - 8:30 PM IST)
+    - cron: "30 13 * * *"
   workflow_dispatch:
 
 permissions:
